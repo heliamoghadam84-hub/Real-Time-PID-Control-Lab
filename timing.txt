@@ -1,0 +1,4 @@
+
+Elapsed 6.000000 s | max start delay 38363.71 us | missed deadlines 102/6000
+Start delay p50 0.07 us | p99 3368.31 us | period jitter RMS 630.53 us
+First overshoot 0.000% | IAE 15.52119 rad | final abs error 0.00000000 rad/s

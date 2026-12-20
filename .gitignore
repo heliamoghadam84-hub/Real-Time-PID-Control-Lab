@@ -1,0 +1,6 @@
+/sim
+/tests
+*.exe
+/trace.csv
+/study
+__pycache__/
